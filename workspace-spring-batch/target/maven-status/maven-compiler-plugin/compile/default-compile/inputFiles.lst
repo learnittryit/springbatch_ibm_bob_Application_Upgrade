@@ -1,0 +1,6 @@
+/Users/user/Downloads/workspace-spring-batch/src/main/java/com/spring/batch/app/step/StudentItemProcessor.java
+/Users/user/Downloads/workspace-spring-batch/src/main/java/com/spring/batch/app/entity/StudentRepo.java
+/Users/user/Downloads/workspace-spring-batch/src/main/java/com/spring/batch/app/config/SpringBatchConfig.java
+/Users/user/Downloads/workspace-spring-batch/src/main/java/com/spring/batch/app/WorkspaceSpringBatchApplication.java
+/Users/user/Downloads/workspace-spring-batch/src/main/java/com/spring/batch/app/entity/Student.java
+/Users/user/Downloads/workspace-spring-batch/src/main/java/com/spring/batch/app/step/JobCompletionNotificationListener.java

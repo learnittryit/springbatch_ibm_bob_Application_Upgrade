@@ -1,0 +1,6 @@
+com/spring/batch/app/entity/StudentRepo.class
+com/spring/batch/app/entity/Student.class
+com/spring/batch/app/step/JobCompletionNotificationListener.class
+com/spring/batch/app/WorkspaceSpringBatchApplication.class
+com/spring/batch/app/config/SpringBatchConfig.class
+com/spring/batch/app/step/StudentItemProcessor.class
